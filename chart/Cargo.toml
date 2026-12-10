@@ -4,3 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+geometry.workspace = true
+shared.workspace = true
+conformance.workspace = true
+views.workspace = true
+clues.workspace = true
+messages.workspace = true
+islandtrait.workspace = true
+rand = "0.10.4"
+rand_chacha = "0.10.0"
